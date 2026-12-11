@@ -26,7 +26,7 @@
   - `01_duckdb_jurimetria.py` (análise SQL com DuckDB sobre a amostra e `releases-index.json`)
   - `02_busca_ancorada_rag.py` (busca literal ancorada em fonte oficial, filtrando `conteudo_status == "tese"` e `cancelado != True`)
   - `03_validar_amostra.py` (validação estrutural dos IDs e campos obrigatórios)
-- **[releases-index.json](releases-index.json)** e **[coverage_matrix.csv](coverage_matrix.csv)** — Índice legível por máquina de todos os 1.493 arquivos de decisões judiciais nos Releases + cobertura transparente por tribunal e UF.
+- **[releases-index.json](releases-index.json)** e **[coverage_matrix.csv](coverage_matrix.csv)** — Índice legível por máquina de todos os arquivos de decisões judiciais nos Releases + cobertura transparente por tribunal e UF.
 - **[benchmark/](benchmark/)** — Especificação v0.1 do **JurisForce Legal Benchmark BR** para avaliar LLMs e pipelines de RAG jurídico sem alucinação.
 
 ## Rodar em 30 segundos
@@ -43,7 +43,7 @@ python exemplos/01_duckdb_jurimetria.py
 
 Este repositório é mantido pela **[JurisForce](https://jurisforce.com.br)** — o sistema operacional do caso jurídico: casos, estratégia, prazos, pesquisa ancorada em fonte oficial, investigação e financeiro no mesmo fluxo. A tecnologia assiste; o advogado decide.
 
-- **Acervo completo (43,7M+ decisões, 1,2M+ normas, precedentes e enunciados):** [JurisForce/acervo-juridico-brasileiro](https://github.com/JurisForce/acervo-juridico-brasileiro)
+- **Acervo completo (44,5M+ decisões, 1,2M+ normas, precedentes e enunciados):** [JurisForce/acervo-juridico-brasileiro](https://github.com/JurisForce/acervo-juridico-brasileiro)
 - **Site oficial:** [jurisforce.com.br](https://jurisforce.com.br)
 - **Licença dos dados:** [Creative Commons Atribuição-NãoComercial 4.0 Internacional (CC BY-NC 4.0)](LICENSE). Ao reutilizar, cite *"JurisForce — Acervo Jurídico Brasileiro"* e preserve a fonte oficial de cada registro. **Uso comercial:** licença separada sob consulta em [jurisforce.com.br/contato](https://jurisforce.com.br/contato).
 - **Código de exemplo e scripts:** MIT.
