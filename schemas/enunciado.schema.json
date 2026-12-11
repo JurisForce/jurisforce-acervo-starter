@@ -1,0 +1,127 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/JurisForce/acervo-juridico-brasileiro/blob/main/schemas/enunciado.schema.json",
+  "title": "Enunciado Jurídico (jfe)",
+  "type": "object",
+  "required": [
+    "id",
+    "orgao",
+    "colecao",
+    "enunciado"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^jfe-[a-z2-7]{16}$"
+    },
+    "orgao": {
+      "type": "string"
+    },
+    "colecao": {
+      "type": "string"
+    },
+    "numero": {
+      "type": [
+        "string",
+        "integer"
+      ]
+    },
+    "titulo": {
+      "type": "string"
+    },
+    "enunciado": {
+      "type": "string"
+    },
+    "excerto": {
+      "type": "string"
+    },
+    "area": {
+      "type": "string"
+    },
+    "tema": {
+      "type": "string"
+    },
+    "subtema": {
+      "type": "string"
+    },
+    "referencias_legais": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "indexacao": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "colegiado": {
+      "type": "string"
+    },
+    "acordao_numero": {
+      "type": [
+        "string",
+        "integer"
+      ]
+    },
+    "acordao_ano": {
+      "type": [
+        "string",
+        "integer"
+      ]
+    },
+    "autor_da_tese": {
+      "type": "string"
+    },
+    "data_sessao": {
+      "type": "string",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+    },
+    "vigente": {
+      "type": [
+        "boolean",
+        "string"
+      ]
+    },
+    "revogada": {
+      "type": [
+        "boolean",
+        "string"
+      ]
+    },
+    "paradigmatico": {
+      "type": [
+        "boolean",
+        "string"
+      ]
+    },
+    "ramo": {
+      "type": "string"
+    },
+    "assuntos": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "fonte": {
+      "type": "object",
+      "required": [
+        "nome"
+      ],
+      "properties": {
+        "nome": {
+          "type": "string"
+        },
+        "url": {
+          "type": "string"
+        }
+      }
+    },
+    "coletado_em": {
+      "type": "string",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+    }
+  }
+}

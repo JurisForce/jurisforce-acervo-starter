@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+title: "JurisForce Acervo Starter — Schemas, DuckDB, RAG e Benchmark"
+message: "Se utilizar este repositório em pesquisas, artigos ou projetos, cite conforme abaixo."
+type: dataset
+authors:
+  - name: "JurisForce"
+    website: "https://jurisforce.com.br"
+repository-code: "https://github.com/JurisForce/jurisforce-acervo-starter"
+url: "https://jurisforce.com.br"
+license: CC-BY-NC-4.0
+date-released: "2026-12-11"

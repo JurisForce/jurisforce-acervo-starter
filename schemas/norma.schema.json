@@ -1,0 +1,107 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/JurisForce/acervo-juridico-brasileiro/blob/main/schemas/norma.schema.json",
+  "title": "Norma / Legislação (jfn)",
+  "type": "object",
+  "required": [
+    "id",
+    "esfera",
+    "tipo",
+    "fonte"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^jfn-[a-z2-7]{16}$"
+    },
+    "esfera": {
+      "type": "string",
+      "enum": [
+        "federal",
+        "estadual",
+        "municipal",
+        "internacional"
+      ]
+    },
+    "uf": {
+      "type": "string"
+    },
+    "municipio": {
+      "type": "string"
+    },
+    "codigo_ibge": {
+      "type": "string"
+    },
+    "orgao": {
+      "type": "string"
+    },
+    "tipo": {
+      "type": "string"
+    },
+    "tipo_na_fonte": {
+      "type": "string"
+    },
+    "numero": {
+      "type": "string"
+    },
+    "ano": {
+      "type": "integer"
+    },
+    "data": {
+      "type": "string",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+    },
+    "data_publicacao": {
+      "type": "string",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+    },
+    "publicacao": {
+      "type": "string"
+    },
+    "titulo": {
+      "type": "string"
+    },
+    "ementa": {
+      "type": "string"
+    },
+    "situacao": {
+      "type": "string"
+    },
+    "revogada": {
+      "type": "boolean"
+    },
+    "versao_texto": {
+      "type": "string"
+    },
+    "conteudo_status": {
+      "type": "string",
+      "enum": [
+        "completo",
+        "retificacao_somente",
+        "metadado_apenas"
+      ]
+    },
+    "urn": {
+      "type": "string"
+    },
+    "texto": {
+      "type": "string"
+    },
+    "ramo": {
+      "type": "string"
+    },
+    "assuntos": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "fonte": {
+      "type": "object"
+    },
+    "coletado_em": {
+      "type": "string",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+    }
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/JurisForce/acervo-juridico-brasileiro/blob/main/schemas/decisao-judicial.schema.json",
+  "title": "Decisão Judicial — Releases (jfd)",
+  "type": "object",
+  "required": [
+    "id",
+    "tribunal",
+    "segmento"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^jfd-[a-z2-7]{16}$"
+    },
+    "tribunal": {
+      "type": "string"
+    },
+    "segmento": {
+      "type": "string"
+    },
+    "tipo": {
+      "type": "string"
+    },
+    "conteudo_status": {
+      "type": "string",
+      "enum": [
+        "completo",
+        "trecho_apenas",
+        "metadado_apenas"
+      ]
+    },
+    "orgao_julgador": {
+      "type": "string"
+    },
+    "relator": {
+      "type": "string"
+    },
+    "classe": {
+      "type": "string"
+    },
+    "assuntos": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "numero_processo": {
+      "type": "string"
+    },
+    "numero_processo_na_fonte": {
+      "type": "string"
+    },
+    "data_julgamento": {
+      "type": "string"
+    },
+    "data_publicacao": {
+      "type": "string"
+    },
+    "ementa": {
+      "type": "string"
+    },
+    "trecho_inteiro_teor": {
+      "type": "string"
+    },
+    "url_oficial": {
+      "type": "string"
+    },
+    "licenca_da_fonte": {
+      "type": "string"
+    }
+  }
+}

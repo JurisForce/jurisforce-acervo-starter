@@ -1,0 +1,104 @@
+{
+  "nome": "Acervo Jurídico Brasileiro",
+  "mantenedor": "JurisForce",
+  "site": "https://jurisforce.com.br",
+  "repositorio": "https://github.com/JurisForce/acervo-juridico-brasileiro",
+  "licenca": "CC-BY-NC-4.0",
+  "uso_comercial": "https://jurisforce.com.br/contato",
+  "atualizado_em": "2026-12-11",
+  "schemas": {
+    "precedente": "schemas/precedente.schema.json",
+    "enunciado": "schemas/enunciado.schema.json",
+    "decisao-administrativa": "schemas/decisao-administrativa.schema.json",
+    "norma": "schemas/norma.schema.json",
+    "decisao-judicial": "schemas/decisao-judicial.schema.json"
+  },
+  "documentacao": {
+    "dicionario_de_dados": "DATA_DICTIONARY.md",
+    "cobertura_e_limitacoes": "COVERAGE.md",
+    "matriz_cobertura_csv": "coverage_matrix.csv",
+    "indice_releases": "releases-index.json",
+    "citacao": "CITATION.cff",
+    "avisos_fontes": "NOTICE"
+  },
+  "colecoes": {
+    "precedentes": {
+      "caminho": "precedentes/",
+      "schema": "schemas/precedente.schema.json",
+      "registros": 16773,
+      "tribunais": 63,
+      "com_tese": 10159,
+      "questao_apenas": 1535,
+      "metadado_apenas": 5079
+    },
+    "enunciados": {
+      "caminho": "enunciados/",
+      "schema": "schemas/enunciado.schema.json",
+      "registros": 29129,
+      "colecoes": {
+        "CJF/jornadas-de-direito.jsonl.gz": {
+          "registros": 1777,
+          "com_url_oficial": 1777
+        },
+        "ENFAM/enunciados-da-enfam.jsonl.gz": {
+          "registros": 162,
+          "com_url_oficial": 162
+        },
+        "TCU/boletim-de-jurisprudencia.jsonl.gz": {
+          "registros": 6080,
+          "com_url_oficial": 6080
+        },
+        "TCU/boletim-de-pessoal.jsonl.gz": {
+          "registros": 1556,
+          "com_url_oficial": 1556
+        },
+        "TCU/informativo-de-licitacoes-e-contratos.jsonl.gz": {
+          "registros": 1996,
+          "com_url_oficial": 1996
+        },
+        "TCU/jurisprudencia-selecionada.jsonl.gz": {
+          "registros": 17029,
+          "com_url_oficial": 17029
+        },
+        "TCU/respostas-a-consultas.jsonl.gz": {
+          "registros": 529,
+          "com_url_oficial": 529
+        }
+      }
+    },
+    "decisoes_administrativas": {
+      "caminho": "decisoes-administrativas/",
+      "schema": "schemas/decisao-administrativa.schema.json",
+      "registros": 595,
+      "colecoes": {
+        "CVM/processos-administrativos-sancionadores.jsonl.gz": {
+          "registros": 595,
+          "com_url_oficial": 595
+        }
+      }
+    },
+    "legislacao": {
+      "caminho": "legislacao/",
+      "schema": "schemas/norma.schema.json",
+      "registros": 1201544,
+      "por_esfera": {
+        "federal": 191699,
+        "estadual": 698420,
+        "municipal": 38601,
+        "atos-de-orgaos-federais": 272663,
+        "tratados": 161
+      },
+      "ufs_estaduais": 27,
+      "municipios": 911,
+      "rfb_tipos_normalizados": 28
+    },
+    "decisoes_judiciais": {
+      "local": "GitHub Releases (ver releases-index.json)",
+      "schema": "schemas/decisao-judicial.schema.json",
+      "registros": 44527731,
+      "assets": 1599,
+      "tribunais": 79,
+      "gib": 27.86
+    }
+  }
+}

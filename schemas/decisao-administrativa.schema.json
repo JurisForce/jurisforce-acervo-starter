@@ -1,0 +1,61 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/JurisForce/acervo-juridico-brasileiro/blob/main/schemas/decisao-administrativa.schema.json",
+  "title": "Decisão Administrativa (jfa)",
+  "type": "object",
+  "required": [
+    "id",
+    "orgao",
+    "colecao"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^jfa-[a-z2-7]{16}$"
+    },
+    "orgao": {
+      "type": "string"
+    },
+    "colecao": {
+      "type": "string"
+    },
+    "processo": {
+      "type": "string"
+    },
+    "fase": {
+      "type": "string"
+    },
+    "ementa": {
+      "type": "string"
+    },
+    "objeto": {
+      "type": "string"
+    },
+    "data_abertura": {
+      "type": "string",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+    },
+    "data_julgamento": {
+      "type": "string",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+    },
+    "fonte": {
+      "type": "object",
+      "required": [
+        "nome"
+      ],
+      "properties": {
+        "nome": {
+          "type": "string"
+        },
+        "url": {
+          "type": "string"
+        }
+      }
+    },
+    "coletado_em": {
+      "type": "string",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+    }
+  }
+}

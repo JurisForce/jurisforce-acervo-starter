@@ -1,0 +1,27 @@
+Acervo Jurídico Brasileiro — Avisos de Fontes e Atribuição
+==========================================================
+
+Compilação, organização, normalização e identificadores próprios:
+Copyright (c) 2026 JurisForce (https://jurisforce.com.br)
+Licenciado sob Creative Commons Atribuição-NãoComercial 4.0 Internacional (CC BY-NC 4.0).
+Uso comercial sujeito a licença separada sob consulta em https://jurisforce.com.br/contato.
+
+Os textos normativos, súmulas, precedentes, enunciados e decisões judiciais ou
+administrativas são atos oficiais públicos (Lei nº 9.610/1998, art. 8º, IV, e Lei nº 12.527/2011).
+A fonte oficial original é preservada em cada registro.
+
+Fontes públicas e projetos abertos utilizados na compilação:
+- Presidência da República (Portal da Legislação / Planalto)
+- Senado Federal — Dados Abertos / LexML
+- ctresb/leis (https://github.com/ctresb/leis) — Licença MIT
+- Supremo Tribunal Federal (STF) — Portal Oficial e Repercussão Geral
+- Superior Tribunal de Justiça (STJ) — Portal de Dados Abertos (CC BY)
+- Tribunal Superior do Trabalho (TST) — Portal Oficial
+- Conselho da Justiça Federal (CJF) / Turma Nacional de Uniformização (TNU)
+- Escola Nacional de Formação e Aperfeiçoamento de Magistrados (ENFAM)
+- Conselho Nacional de Justiça (CNJ) — Banco Nacional de Precedentes (BNP/Pangea) e DJEN
+- Tribunal de Contas da União (TCU) — Dados Abertos
+- Comissão de Valores Mobiliários (CVM) — Dados Abertos
+- Tribunais Regionais Federais (TRFs), Tribunais de Justiça (TJs), Tribunais Regionais do
+  Trabalho (TRTs), Tribunais Eleitorais, Tribunais Militares, Tribunais de Contas e Órgãos
+  Administrativos indicados individualmente no campo `fonte` / `fontes` / `url_oficial`.
