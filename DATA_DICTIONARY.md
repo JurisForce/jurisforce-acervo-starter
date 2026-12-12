@@ -13,6 +13,7 @@ Cada registro possui um identificador estável de 20 caracteres com prefixo por 
 | `jfa-` | Decisão administrativa | [decisao-administrativa.schema.json](schemas/decisao-administrativa.schema.json) | `decisoes-administrativas/<órgão>/<coleção>.jsonl.gz` |
 | `jfn-` | Norma / legislação | [norma.schema.json](schemas/norma.schema.json) | `legislacao/<esfera>/.../*.jsonl.gz` |
 | `jfd-` | Decisão judicial | [decisao-judicial.schema.json](schemas/decisao-judicial.schema.json) | GitHub Releases (`<segmento>__<TRIBUNAL>__<período>.jsonl.gz`) |
+| `jft-` | Taxonomia oficial (TPU CNJ) | [taxonomia-tpu.schema.json](schemas/taxonomia-tpu.schema.json) | `taxonomias/CNJ/<tabela>.jsonl.gz` |
 
 ## Semântica de Qualidade (`conteudo_status`)
 

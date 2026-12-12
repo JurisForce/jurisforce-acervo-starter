@@ -9,19 +9,22 @@ Este documento apresenta de forma transparente o que o **Acervo Jurídico Brasil
 | Decisões judiciais (Releases) | 44.527.731 | 79 tribunais/órgãos em 1.599 assets (27.86 GiB); ver tabela por tribunal em `coverage_matrix.csv` |
 | Legislação federal | 191.699 | Principais códigos e leis estruturantes (incl. CF/88, CC, CPC, CP, CPP, CLT, CTN, CDC, ECA, LGPD, Lei 14.133/2021 e LC 214/2025) compilados; maioria histórica em `versao_texto: original` |
 | Legislação estadual | 698.420 | 27 UFs presentes, porém **PR (8)** e **RJ (1.335)** têm cobertura parcial na fonte |
-| Legislação municipal | 38.601 | 911 de 5.570 municípios brasileiros; cobertura concentrada em municípios com SAPL público |
-| Atos de órgãos federais | 272.663 | 90 órgãos/agências; RFB normalizada em 28 tipos de ato |
-| Tratados internacionais | 161 | OIT, bitributação e direitos humanos |
-| Enunciados | 29.129 | CJF, ENFAM e TCU (saneados: sem duplicação de súmulas/consultas TCU, arrays JSON reais e URL oficial preservada) |
-| Precedentes qualificados | 16.773 | **10.159** com tese/enunciado, **1.535** apenas com questão jurídica e **5.079** apenas metadados (majoritariamente controle concentrado STF) |
+| Legislação municipal | 38.623 | 911 de 5.570 municípios brasileiros; cobertura concentrada em municípios com SAPL público |
+| Atos de órgãos federais | 272.669 | 90 órgãos/agências; RFB normalizada em 28 tipos de ato |
+| Tratados internacionais | 1.720 | OIT, bitributação, direitos humanos e decretos promulgatórios federais (Mercosul, cooperação jurídica, comércio, clima e demais convenções) |
+| Enunciados | 29.475 | CJF, ENFAM, TCU, **FONAJE** (Cíveis, Criminais e Fazenda Pública) e **PGFN** (Lei 14.133/21 e 8.666/93), saneados com arrays JSON reais e URL oficial |
+| Precedentes qualificados | 17.325 | **15.733** com tese/enunciado, **1.535** apenas com questão jurídica e **57** apenas metadados (inclui STF Controle Concentrado enriquecido + Súmulas **CARF**, **AGU**, **TCDF**, **PGDF** e **CFOAB**) |
 | Decisões administrativas | 595 | CVM (PAS); grandes volumes administrativos (CARF, TIT-SP, CVM, CADE) ficam nos Releases sob `orgaos-administrativos` |
+| Taxonomias oficiais (TPU CNJ) | 8.844 | Classes, Assuntos, Movimentos e Documentos oficiais do CNJ com hierarquia reconstruída (`taxonomias/CNJ/`) |
 
-## 2. Limitações Conhecidas (Transparência para Pesquisa, Jurimetria e IA)
+## 2. Limitações Conhecidas e Fontes Bloqueadas (Transparência para Pesquisa, Jurimetria e IA)
 
 1. **Cobertura desigual entre tribunais nas decisões (Releases):** a Justiça Eleitoral (TSE/TREs), parte dos TRTs (13 tribunais com 24–50 registros), TJRN, TJMSP e 25 TCEs estaduais ainda têm cobertura ausente ou inicial. Não trate a contagem do acervo como denominador oficial do Poder Judiciário sem consultar `coverage_matrix.csv`.
-2. **Registros `metadado_apenas` e `retificacao_somente`:** use o campo `conteudo_status` (ver [DATA_DICTIONARY.md](DATA_DICTIONARY.md)) para filtrar registros com texto completo em pipelines de RAG.
-3. **Decisões de 1º grau:** varas, comarcas e juizados de 1º grau não entram nas decisões judiciais; turmas recursais de 2º grau dos juizados estão incluídas.
-4. **Licença e uso comercial:** este acervo é disponibilizado em **acesso aberto não comercial (`CC BY-NC 4.0`)** — não é licença open-source OSI irrestrita para fins comerciais. Para uso comercial, consulte [jurisforce.com.br/contato](https://jurisforce.com.br/contato).
+2. **Fontes oficialmente bloqueadas por WAF/403/401 (não contornamos barreiras técnicas):** Súmulas do TSE (`tse.jus.br`, HTTP 403), Regimento Interno do STF (`stf.jus.br`, HTTP 403) e do STJ/BDJur (`bdjur.stj.jus.br`, HTTP 403), API MRE Concórdia (`aplicacao.itamaraty.gov.br`, HTTP 401 — mitigada parcialmente pelos 1.559 decretos promulgatórios federais já presentes no acervo), além dos portais de decisões de TJSC/TJRS/TJTO/TSE/TREs sob anti-bot.
+3. **Legislação estadual PR/RJ e municipal:** 27 UFs estão presentes, mas PR e RJ ainda dependem de portais estaduais legados com paginação restrita; na esfera municipal, São Paulo (Capital) foi reforçada com suas leis estruturantes (Lei Orgânica, ISS, Plano Diretor, Zoneamento, Obras e leis recentes), mas o total municipal ainda cobre uma fração dos 5.570 municípios.
+4. **Registros `metadado_apenas` e `retificacao_somente`:** use o campo `conteudo_status` (ver [DATA_DICTIONARY.md](DATA_DICTIONARY.md)) para filtrar registros com texto completo em pipelines de RAG.
+5. **Decisões de 1º grau:** varas, comarcas e juizados de 1º grau não entram nas decisões judiciais; turmas recursais de 2º grau dos juizados estão incluídas.
+6. **Licença e uso comercial:** este acervo é disponibilizado em **acesso aberto não comercial (`CC BY-NC 4.0`)** — não é licença open-source OSI irrestrita para fins comerciais. Para uso comercial, consulte [jurisforce.com.br/contato](https://jurisforce.com.br/contato).
 
 ## 3. Top 20 Tribunais em Decisões (Releases)
 

@@ -1,0 +1,92 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/JurisForce/acervo-juridico-brasileiro/blob/main/schemas/taxonomia-tpu.schema.json",
+  "title": "Taxonomia Oficial — TPU CNJ (jft)",
+  "type": "object",
+  "required": [
+    "id",
+    "orgao",
+    "taxonomia",
+    "tabela",
+    "nome",
+    "fonte"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^jft-[a-z2-7]{16}$"
+    },
+    "orgao": {
+      "type": "string"
+    },
+    "taxonomia": {
+      "type": "string"
+    },
+    "tabela": {
+      "type": "string",
+      "enum": [
+        "classes",
+        "assuntos",
+        "movimentos",
+        "documentos"
+      ]
+    },
+    "codigo": {
+      "type": [
+        "integer",
+        "string"
+      ]
+    },
+    "codigo_pai": {
+      "type": [
+        "integer",
+        "string"
+      ]
+    },
+    "nome": {
+      "type": "string"
+    },
+    "hierarquia": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "nivel": {
+      "type": "integer"
+    },
+    "sigla": {
+      "type": "string"
+    },
+    "sigla_antiga": {
+      "type": "string"
+    },
+    "natureza": {
+      "type": "string"
+    },
+    "polo_ativo": {
+      "type": "string"
+    },
+    "polo_passivo": {
+      "type": "string"
+    },
+    "glossario": {
+      "type": "string"
+    },
+    "situacao": {
+      "type": "string"
+    },
+    "justicas": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "versao_cnj": {
+      "type": "string"
+    },
+    "fonte": {
+      "type": "object"
+    }
+  }
+}

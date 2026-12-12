@@ -22,6 +22,14 @@ Fontes públicas e projetos abertos utilizados na compilação:
 - Conselho Nacional de Justiça (CNJ) — Banco Nacional de Precedentes (BNP/Pangea) e DJEN
 - Tribunal de Contas da União (TCU) — Dados Abertos
 - Comissão de Valores Mobiliários (CVM) — Dados Abertos
+- Conselho Administrativo de Recursos Fiscais (CARF) — Súmulas Consolidadas (Gov.br)
+- Advocacia-Geral da União (AGU) — Súmulas Consolidadas (DOU)
+- Procuradoria-Geral da Fazenda Nacional (PGFN) — Enunciados (Gov.br)
+- Autoridade Nacional de Proteção de Dados (ANPD) — Resoluções e Portarias (Gov.br)
+- Fórum Nacional de Juizados Especiais (FONAJE / CNJ) — Enunciados Cíveis, Criminais e da Fazenda Pública
+- CNJ — Tabelas Processuais Unificadas (TPU: Classes, Assuntos, Movimentos e Documentos)
+- Tribunal de Contas do Distrito Federal (TCDF) e Procuradoria-Geral do DF (PGDF / SINJ-DF)
+- Prefeitura de São Paulo — Catálogo de Legislação Municipal (PRODAM)
 - Tribunais Regionais Federais (TRFs), Tribunais de Justiça (TJs), Tribunais Regionais do
   Trabalho (TRTs), Tribunais Eleitorais, Tribunais Militares, Tribunais de Contas e Órgãos
   Administrativos indicados individualmente no campo `fonte` / `fontes` / `url_oficial`.
